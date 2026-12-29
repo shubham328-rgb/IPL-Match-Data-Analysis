@@ -48,7 +48,10 @@ This project is designed to demonstrate real-world data analysis skills using Py
    - Out of 1095 matches:
      - Toss winners won 554 matches
      - Toss winners lost 536 matches
-   - Winning the toss shows only a small advantage.
+   - Toss winners won 50.8% of decided matches, which is not significantly different from half (p = 0.61).
+   - The decision matters more: teams that won the toss won 53.9% when fielding first and 45.4% when batting first (chi-square p = 0.009; 95% interval for the gap 2.3 to 14.6 points).
+   - The pattern holds within seasons (adjusted odds ratio 1.38), but it does not prove that fielding first causes wins.
+   - Run `python toss_test.py path/to/matches.csv` to reproduce this.
 
 6. **Season Growth**  
    - The number of matches per season indicates expansion and scheduling changes over the years.
@@ -62,6 +65,7 @@ The analysis was completed using:
 - **Python**
 - **Pandas** – Data manipulation and transformation
 - **Matplotlib** – Graphical visualization
+- **SciPy** – Hypothesis tests
 
 ---
 
